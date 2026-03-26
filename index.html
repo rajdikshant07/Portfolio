@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dikshant Raj - Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Advanced Dynamic Elements -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <div class="scroll-progress-container">
+        <div class="scroll-progress" id="scroll-progress"></div>
+    </div>
+
+    <!-- Abstract Background -->
+    <div id="tsparticles"></div>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="nav-logo">DR.</a>
+        <div class="nav-links">
+            <a href="#about" class="nav-link active">About</a>
+            <a href="#resume" class="nav-link">Resume</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#experience" class="nav-link">Training</a>
+            <a href="#certifications" class="nav-link">Certifications</a>
+            <a href="#achievements" class="nav-link">Achievements</a>
+        </div>
+        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero fade-in-section">
+            <div class="hero-content">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="gradient-text">Dikshant Raj</h1>
+                <h2 class="role glass-pill" style="min-width: 250px;"><span id="typed-text"></span></h2>
+                <p class="bio">
+                    Passionate Full-Stack Developer specializing in MERN stack and modern web technologies. I build scalable applications, intelligent systems, and beautiful user experiences.
+                </p>
+                <div class="social-links">
+                    <a href="https://github.com/rajdikshant07" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/dikshant-raj" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:rajdikshant07@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+919304776050" class="social-icon"><i class="fas fa-phone"></i></a>
+                </div>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glass-card profile-card">
+                    <div class="profile-avatar"><i class="fas fa-user-astronaut"></i></div>
+                    <div class="profile-info">
+                        <h3>Dikshant Raj</h3>
+                        <p>Available for work</p>
+                    </div>
+                    <div class="status-indicator"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="fade-in-section">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="h-line"></div>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+                
+                <!-- Main Bio Card -->
+                <div class="glass-card" style="padding: 3rem; font-size: 1.05rem; line-height: 1.8; color: var(--text-secondary); display: flex; flex-direction: column;">
+                    <h3 style="color: var(--accent-1); font-size: 1.5rem; margin-bottom: 1rem;"><i class="fas fa-user-circle"></i> Who I Am</h3>
+                    <p>I’m a web development enthusiast with a strong interest in software development and a passion for building practical, user-centered applications. Skilled in <span style="color: var(--text-primary); font-weight: 500;">C++, C, React, Node.js, JavaScript, PHP, Python, MySQL, HTML, and CSS</span>, I enjoy turning ideas into clean, efficient, and scalable solutions. My focus lies in full-stack development, where I can work across the front-end and back-end to create seamless experiences for users.</p>
+                    
+                    <p style="margin-top: 1.5rem;">I enjoy experimenting with new technologies, solving challenging problems, and collaborating on projects that push my skills further. I’m always looking for opportunities to contribute, learn, and grow as a developer. I’m open to internships, collaborative projects, and connecting with like-minded professionals in the tech community.</p>
+                </div>
+
+                <!-- Projects/Domain Highlight -->
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    
+                    <div class="glass-card" style="padding: 2rem;">
+                        <h3 style="color: var(--accent-2); font-size: 1.3rem; margin-bottom: 0.5rem;"><i class="fas fa-layer-group"></i> Domain Expertise</h3>
+                        <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.6;">I have experience building projects across multiple domains, including healthcare, agriculture, and AI-driven platforms. Notable projects include:</p>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; height: 100%;">
+                        <!-- Project Mini Cards -->
+                        <div class="glass-card" style="padding: 1.5rem; text-align: left; display: flex; flex-direction: column; justify-content: center;">
+                            <i class="fas fa-heartbeat" style="font-size: 1.8rem; color: #ec4899; margin-bottom: 1rem;"></i>
+                            <h4 style="color: var(--text-primary); font-size: 1rem; margin-bottom: 0.5rem;">Heart Healthcare</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.4;">A crowdfunding platform to help patients raise medical funds.</p>
+                        </div>
+
+                        <div class="glass-card" style="padding: 1.5rem; text-align: left; display: flex; flex-direction: column; justify-content: center;">
+                            <i class="fas fa-leaf" style="font-size: 1.8rem; color: #10b981; margin-bottom: 1rem;"></i>
+                            <h4 style="color: var(--text-primary); font-size: 1rem; margin-bottom: 0.5rem;">AgriPower</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.4;">A tech solution supporting farmers with tools and resources.</p>
+                        </div>
+
+                        <div class="glass-card" style="padding: 1.5rem; text-align: left; display: flex; flex-direction: column; justify-content: center;">
+                            <i class="fas fa-robot" style="font-size: 1.8rem; color: var(--accent-1); margin-bottom: 1rem;"></i>
+                            <h4 style="color: var(--text-primary); font-size: 1rem; margin-bottom: 0.5rem;">AI Matchmaking</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.4;">Matches startups with investors using an intelligent data-driven logic.</p>
+                        </div>
+
+                        <div class="glass-card" style="padding: 1.5rem; text-align: left; display: flex; flex-direction: column; justify-content: center;">
+                            <i class="fas fa-car" style="font-size: 1.8rem; color: #f59e0b; margin-bottom: 1rem;"></i>
+                            <h4 style="color: var(--text-primary); font-size: 1rem; margin-bottom: 0.5rem;">Smart Traffic</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.4;">Intelligent platform to reduce congestion and improve flow.</p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="fade-in-section">
+            <div class="resume-container">
+                <h2 class="resume-header-title">My Resume</h2>
+                
+                <div class="resume-contact-bar">
+                    <a href="mailto:rajdikshant07@gmail.com"><i class="fas fa-envelope"></i> rajdikshant07@gmail.com</a>
+                    <a href="tel:+919304776050"><i class="fas fa-phone"></i> +91-9304776050</a>
+                    <a href="https://www.linkedin.com/in/dikshant-raj" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://github.com/rajdikshant07" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+
+                <div class="resume-tabs">
+                    <button class="resume-tab" data-target="resume-education">Education</button>
+                    <button class="resume-tab" data-target="resume-skills">Skills</button>
+                    <button class="resume-tab" data-target="resume-projects">Projects</button>
+                    <button class="resume-tab active" data-target="resume-extracurricular">Extracurricular</button>
+                    <button class="resume-tab" data-target="resume-certificates">Certificates</button>
+                </div>
+
+                <div class="resume-content-area">
+                    <div id="resume-education" class="resume-pane">
+                        <div id="resume-education-container" class="education-grid"></div>
+                    </div>
+                    <div id="resume-skills" class="resume-pane">
+                        <div id="resume-skills-container" class="skills-grid"></div>
+                    </div>
+                    <div id="resume-projects" class="resume-pane">
+                        <div id="resume-projects-container" class="projects-grid"></div>
+                    </div>
+                    <div id="resume-extracurricular" class="resume-pane active">
+                        <div id="extracurricular-container"></div>
+                    </div>
+                    <div id="resume-certificates" class="resume-pane">
+                        <div id="resume-certificates-container" class="cert-grid"></div>
+                    </div>
+                </div>
+
+                <div class="resume-download-bar">
+                    <a href="New%20CV%2012324501.pdf" target="_blank" download="Dikshant_Raj_CV.pdf" class="btn btn-primary resume-download-btn"><i class="fas fa-file-download"></i> Download Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="fade-in-section">
+            <div class="section-header">
+                <h2>Education</h2>
+                <div class="h-line"></div>
+            </div>
+            <div id="education-container" class="education-grid"></div>
+        </section>
+
+        <!-- Dynamic Container Sections -->
+        <section id="skills" class="fade-in-section">
+            <div class="section-header">
+                <h2>Technical Arsenal</h2>
+                <div class="h-line"></div>
+            </div>
+            <div id="skills-container" class="skills-grid"></div>
+        </section>
+
+        <section id="projects" class="fade-in-section">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <div class="h-line"></div>
+            </div>
+            <div id="projects-container" class="projects-grid"></div>
+        </section>
+
+        <section id="experience" class="fade-in-section">
+            <div class="section-header">
+                <h2>Training</h2>
+                <div class="h-line"></div>
+            </div>
+            <div class="timeline-container">
+                <div id="experience-container" class="timeline"></div>
+            </div>
+        </section>
+
+        <section id="certifications" class="fade-in-section">
+            <div class="section-header">
+                <h2>Certifications</h2>
+                <div class="h-line"></div>
+            </div>
+            <div id="certifications-container" class="cert-grid"></div>
+        </section>
+
+        <section id="achievements" class="fade-in-section">
+            <div class="section-header">
+                <h2>Achievements</h2>
+                <div class="h-line"></div>
+            </div>
+            <div id="achievements-container" class="cert-grid"></div>
+        </section>
+        
+        <!-- Contact Section -->
+        <footer id="contact" class="fade-in-section">
+            <div class="contact-wrapper">
+                <div class="contact-header">
+                    <h2>Get <span class="gradient-text">In Touch</span></h2>
+                    <div class="contact-underline"></div>
+                    <p>Have a question or want to work together? Fill out the form below or reach out directly through my contact information.</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Left: Form -->
+                    <div class="contact-form-box">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="your.email@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" placeholder="Your message..." required></textarea>
+                            </div>
+                            <button type="button" class="btn btn-primary full-width" onclick="alert('Message Sent!')">Send Message</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Right: Info -->
+                    <div class="contact-info-box">
+                        <h3>Contact Information</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="info-details">
+                                    <span class="info-label">Email</span>
+                                    <a href="mailto:rajdikshant07@gmail.com" class="info-value">rajdikshant07@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-phone"></i></div>
+                                <div class="info-details">
+                                    <span class="info-label">Phone</span>
+                                    <a href="tel:+919304776050" class="info-value">+91-9304776050</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fab fa-linkedin-in"></i></div>
+                                <div class="info-details">
+                                    <span class="info-label">LinkedIn</span>
+                                    <a href="https://linkedin.com/in/dikshant-raj" target="_blank" class="info-value">linkedin.com/in/dikshant-raj</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fab fa-github"></i></div>
+                                <div class="info-details">
+                                    <span class="info-label">GitHub</span>
+                                    <a href="https://github.com/rajdikshant07" target="_blank" class="info-value">github.com/rajdikshant07</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="follow-me">
+                            <h4>Follow Me</h4>
+                            <div class="social-circles">
+                                <a href="https://twitter.com" target="_blank" class="social-circle">T</a>
+                                <a href="https://instagram.com" target="_blank" class="social-circle">I</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-footer-bar">
+                    Looking forward to hearing from you!
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Dikshant Raj. All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
